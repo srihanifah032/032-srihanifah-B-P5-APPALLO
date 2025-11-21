@@ -1,0 +1,226 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Apollo</title>
+
+  <!-- Tailwind -->
+  <script src="https://cdn.tailwindcss.com"></script>
+
+  <!-- Custom CSS -->
+  <style>
+    body {
+      font-family: 'Inter', sans-serif;
+    }
+
+    .hero-title {
+      color: #1E4ED8; /* Biru tebal */
+      font-weight: 800;
+    }
+
+    .feature-card {
+      transition: 0.3s ease;
+    }
+    .feature-card:hover {
+      transform: translateY(-5px);
+      box-shadow: 0 10px 25px rgba(0,0,0,0.15);
+    }
+
+    .footer-bg {
+      background-color: #0f172a; /* navy gelap */
+    }
+  </style>
+</head>
+
+<body class="bg-white">
+
+  <!-- HEADER -->
+  <header class="w-full shadow-md">
+    <div class="max-w-7xl mx-auto px-6 py-4 flex justify-between items-center">
+      
+      <h1 class="text-3xl font-bold text-blue-600">APOLLO</h1>
+
+      <nav class="flex items-center gap-6 text-gray-700">
+        <a href="#" class="hover:text-blue-600">Home</a>
+        <a href="#" class="hover:text-blue-600">Features</a>
+
+        <button class="border border-blue-600 text-blue-600 px-4 py-1 rounded-lg hover:bg-blue-50">
+          Sign In
+        </button>
+
+        <button class="bg-blue-600 text-white px-4 py-1 rounded-lg hover:bg-blue-700">
+          Sign Up
+        </button>
+      </nav>
+    </div>
+  </header>
+
+
+  <!-- HERO SECTION -->
+  <section class="max-w-7xl mx-auto px-6 py-20 grid grid-cols-1 md:grid-cols-2 gap-10">
+
+    <!-- Text -->
+    <div class="flex flex-col justify-center">
+      <h4 class="text-4xl md:text-4xl hero-title leading-tight">
+        LEARN, BUILD, & SHOWCASE ALL IN ONE PLATFORM
+      </h4>
+
+      <p class="text-gray-600 mt-6 text-lg">
+        APOLLO is the Advanced Programming and Online Learning Laboratory that combines LMS, Project Management, and Portfolio in a seamless ecosystem. Learn new skills, collaborate on real projects, and showcase your achievements-all within one integrated platform..
+      </p>
+
+      <div class="flex gap-4 mt-8">
+        <button class="bg-blue-600 text-white px-5 py-2 rounded-lg hover:bg-blue-700">
+          Get Started for Free
+        </button>
+
+        <button class="border border-blue-600 text-blue-600 px-5 py-2 rounded-lg hover:bg-blue-50">
+          Explore Features
+        </button>
+      </div>
+    </div>
+
+    <!-- Image -->
+    <div class="flex justify-center">
+      <img 
+        src="ilustation.jpg" 
+        class="w-96 h-auto"
+      />
+    </div>
+
+  </section>
+
+
+  <!-- FEATURES SECTION -->
+  <section class="bg-blue-50 py-20">
+    <div class="max-w-7xl mx-auto px-6">
+
+      <h3 class="text-center text-2xl font-bold">What You'll Get With Apollo</h3>
+      <p class="text-center text-gray-600 mt-2 mb-12">
+        A powerful ecosystem designed to help you learn faster, build smarter, and showcase better.
+      </p>
+
+      <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+
+        <!-- CARD 1 -->
+<div class="feature-card bg-white p-6 rounded-xl shadow-sm">
+    <div class="flex justify-center mb-4">
+        <div class="w-12 h-12 bg-blue-100 rounded-xl flex items-center justify-center overflow-hidden">
+            <img src="LMS icon.jpg"
+                 alt="Card Icon"
+                 class="w-8 h-8 object-contain">
+        </div>
+    </div>
+    <h4 class="font-bold text-center">Learn Anything</h4>
+    <p class="text-gray-600 text-center mt-2">
+        Master programming skills with structured modules, interactive lessons, quizzes, and coding challenges. Learn by doing, track your progress, and stay on the path to becoming job-ready..
+    </p>
+</div>
+
+
+        <!-- Card 2 -->
+        <div class="feature-card bg-white p-6 rounded-xl shadow-sm">
+    <div class="flex justify-center mb-4">
+        <div class="w-12 h-12 rounded-xl bg-green-100 flex items-center justify-center">
+            <img src="PM icon.jpg" class="w-7 h-7" alt="">
+        </div>
+    </div>
+    <h4 class="font-bold text-center">Project Management</h4>
+    <p class="text-gray-600 text-center mt-2">
+        Turn your knowledge into real experience. Collaborate with teammates, manage tasks, and track progress - just like working on real-world projects.
+    </p>
+</div>
+
+        <div class="feature-card bg-white p-6 rounded-xl shadow-sm">
+    <div class="flex justify-center mb-4">
+      <div class="w-12 h-12 bg-red-100 rounded-xl flex items-center justify-center overflow-hidden">
+        <img
+          src="Port icon.jpg"
+          alt="Port icon.jpg"
+          class="w-8 h-8 object-contain"
+        >
+      </div>
+    </div>
+
+    <h4 class="font-bold text-center">Portfolio Management</h4>
+    <p class="text-gray-600 text-center mt-2">
+      Showcase your best work in one place. Every project you build in Apollo can be instantly added to your portfolio to share with recruiters, peers, and the word.
+    </p>
+  </div>
+
+</div>
+
+      </div>
+    </div>
+  </section>
+
+
+
+  <!-- READY SECTION -->
+  <section class="py-20">
+    <div class="max-w-5xl mx-auto px-6 bg-blue-100 p-10 rounded-2xl text-center">
+      <div class="text-4xl mb-3">🚀</div>
+      <h3 class="text-2xl font-bold">Ready to Launch Your Journey?</h3>
+
+      <p class="text-gray-600 mt-3 mb-8">
+        Join Apollo today and experience the all-in-one ecosystem to learn programming, build real projects, and showcase your portfolio.
+      </p>
+
+      <button class="bg-blue-600 text-white px-6 py-2 rounded-lg hover:bg-blue-700">
+        Get Started Free
+      </button>
+    </div>
+  </section>
+
+    </div>
+  </footer>
+<footer class="footer-bg text-white py-16 px-10">
+  <div class="max-w-7xl mx-auto grid grid-cols-1 md:grid-cols-3 gap-10">
+
+      <!-- Left -->
+      <div>
+          <h2 class="text-2xl font-bold mb-4">APOLLO</h2>
+          <p class="text-sm mb-6">Advanced Programming and Online Learning Laboratory</p>
+
+          <div class="space-y-3 text-sm">
+              <p class="flex items-center gap-2">
+                  📞 +62 1234 5678 9101
+              </p>
+              <p class="flex items-center gap-2">
+                  ✉️ apollo@apollo.com
+              </p>
+              <p class="flex items-center gap-2">
+                  📍 Kampus 4 Universitas Ahmad Dahlan
+              </p>
+          </div>
+      </div>
+
+      <!-- Middle -->
+      <div>
+          <h3 class="font-semibold mb-4">Quick Links</h3>
+          <ul class="space-y-2 text-sm">
+              <li>Home</li>
+              <li>Features</li>
+              <li>How it works</li>
+          </ul>
+      </div>
+
+      <!-- Right -->
+      <div>
+          <h3 class="font-semibold mb-4">Resources</h3>
+          <ul class="space-y-2 text-sm">
+              <li>Support</li>
+              <li>Privacy policy</li>
+              <li>Terms of use</li>
+          </ul>
+      </div>
+  </div>
+
+  <div class="footer-line mt-12 mb-6"></div>
+
+  <p class="text-center text-sm text-gray-400">©2025 APOLLO – All rights reserved</p>
+</footer>
+
+</body>
+</html>
